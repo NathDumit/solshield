@@ -11,3 +11,6 @@ __pycache__/
 *.key
 .venv/
 venv/
+
+# Segurança e caches
+node_modules/
